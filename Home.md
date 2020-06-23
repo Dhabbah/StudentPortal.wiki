@@ -83,7 +83,7 @@ Using a student portal is efficient (saves time and money) and makes accessing t
 
 # Conclusion
 
-This lab was aimed to make us apply everything we learned in Module 1 for web development into one project. The student portal used everything we learned so far from complex databases to html and css styling.
+This project was aimed to make us apply everything we learned in Module 1 for web development into one project. The student portal used everything we learned so far from complex databases to html and css styling.
 
 
 
