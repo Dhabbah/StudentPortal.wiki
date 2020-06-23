@@ -1,8 +1,12 @@
-# Welcome to the Lab1_Web_Development wiki!
+StudentPortal was a group project developed by 
+1.	**Khalid Dhabbah**
+2.	William D Hoang
+3.	Henri V. Ho
+
 
 # Introduction
 
-For this lab, we have created a multi-page responsive student portal where we are able to create logins/passwords using MongoDB and FireBase databases, linking different pages together using Angular CLI, and being able to use html, css styling, bootstrap, typescript, and some other libraries to create different web pages. 
+We have created a multi-page responsive student portal where we are able to create logins/passwords using MongoDB and FireBase databases, linking different pages together using Angular CLI, and being able to use html, css styling, bootstrap, typescript, and some other libraries to create different web pages. 
 
 # Objectives
 
